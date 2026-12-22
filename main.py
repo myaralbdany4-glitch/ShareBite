@@ -25,6 +25,7 @@ def main():
         print(order_status(total))
         if not can_create(len(items), total):
             print(f"Add SAR {100-total:.2f} to reach the minimum.")
+            print("Estimated delivery per member (SAR):", *(f"{x:.2f}" for x in shares(fee, len(items))))
             return
         for i, part in enumerate(shares(fee, len(items)), 1):
             print(f"Member {i}: delivery SAR {part:.2f}")
