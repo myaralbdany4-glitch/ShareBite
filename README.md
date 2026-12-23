@@ -19,5 +19,5 @@ ShareBite helps students check a group lunch order and split the delivery fee.
 ## Team
 
 - Mayar Albaidani — Product Owner
-- Hoor Alharbi — Software Developer
-- Hala Almutairi — QA Tester and QA Engineer
+- Hoor Alharbi — QA Tester and QA Engineer
+- Hala Almutairi — Software Developer
